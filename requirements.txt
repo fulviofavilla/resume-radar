@@ -1,7 +1,7 @@
 # API
-fastapi>=0.142.2
-uvicorn[standard]>=0.54.0
-python-multipart>=0.0.32
+fastapi>=0.165.1
+uvicorn[standard]>=0.55.0
+python-multipart>=0.0.34
 
 # LLM & Agent
 openai>=3.23.0
